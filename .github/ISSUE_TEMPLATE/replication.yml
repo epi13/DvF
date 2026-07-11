@@ -1,0 +1,25 @@
+name: Replication
+description: Propose reproduction or replication of a claim, result, or analysis.
+title: "[Replication]: "
+labels: ["kind:replication", "status:needs-triage"]
+body:
+  - type: textarea
+    id: original
+    attributes: {label: Original claim or result and source}
+    validations: {required: true}
+  - type: textarea
+    id: target
+    attributes: {label: Reproduction target, description: Identify data, code, commit, protocol, and outputs.}
+    validations: {required: true}
+  - type: textarea
+    id: availability
+    attributes: {label: Software and data availability, description: Include license and access limits.}
+    validations: {required: true}
+  - type: textarea
+    id: deviations
+    attributes: {label: Known or planned deviations}
+    validations: {required: true}
+  - type: textarea
+    id: success
+    attributes: {label: Preregistered success criteria}
+    validations: {required: true}

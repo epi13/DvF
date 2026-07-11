@@ -1,0 +1,25 @@
+name: Software bug
+description: Report a reproducible problem in repository software.
+title: "[Bug]: "
+labels: ["area:software", "status:needs-triage"]
+body:
+  - type: textarea
+    id: behavior
+    attributes: {label: Observed behavior}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected behavior}
+    validations: {required: true}
+  - type: textarea
+    id: reproduce
+    attributes: {label: Minimal reproduction and inputs}
+    validations: {required: true}
+  - type: textarea
+    id: environment
+    attributes: {label: Environment and version information}
+    validations: {required: true}
+  - type: textarea
+    id: impact
+    attributes: {label: Research or data-integrity impact}
+    validations: {required: true}

@@ -1,0 +1,4 @@
+schema_version: 1
+project: DvF
+random_seed: 1729
+output_directory: results/local

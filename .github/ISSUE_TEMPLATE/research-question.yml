@@ -1,0 +1,29 @@
+name: Research question
+description: Propose a precise, testable research question.
+title: "[Question]: "
+labels: ["kind:question", "status:needs-triage"]
+body:
+  - type: textarea
+    id: question
+    attributes: {label: Precise question, description: Define terms and scope.}
+    validations: {required: true}
+  - type: textarea
+    id: importance
+    attributes: {label: Why it matters}
+    validations: {required: true}
+  - type: textarea
+    id: concepts
+    attributes: {label: Bundled concepts, description: Which apparent binaries or bundled meanings need separation?}
+    validations: {required: true}
+  - type: textarea
+    id: assumptions
+    attributes: {label: Current assumptions}
+    validations: {required: true}
+  - type: textarea
+    id: tests
+    attributes: {label: Possible tests or discriminating observations}
+    validations: {required: true}
+  - type: input
+    id: disciplines
+    attributes: {label: Relevant disciplines}
+    validations: {required: true}

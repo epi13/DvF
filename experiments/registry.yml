@@ -1,0 +1,12 @@
+schema_version: 1
+experiments: []
+deferred_registration:
+  scope: "Register the five prospectus-derived arms as executable experiments."
+  reason: "The bootstrap establishes conceptual designs but must not invent reviewed hypotheses, apparatus, data access, or completed protocols."
+  acceptance_criteria:
+    - "Each entry links existing reviewed hypothesis and assumption records."
+    - "Each entry identifies a protocol, analysis plan, exclusions, metrics, and stopping rule."
+    - "The declared run type distinguishes simulation, physical, imported, synthetic, or demonstration-only data."
+  dependencies:
+    - "Phase 1 claim and assumption formalization"
+    - "Domain review appropriate to each arm"

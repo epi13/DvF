@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/epi13/DvF/schemas/agent-run.schema.json",
+  "title": "DvF agent run",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["run_id", "timestamp_utc", "task", "status", "agent", "inputs", "outputs", "tools", "verification", "limitations", "handoff"],
+  "properties": {
+    "run_id": {"type": "string", "minLength": 1},
+    "timestamp_utc": {"type": "string", "format": "date-time"},
+    "human_operator": {"type": "string"},
+    "issue_or_pull_request": {"type": "string"},
+    "task": {"type": "string", "minLength": 1},
+    "status": {"enum": ["planned", "in_progress", "complete", "partial", "blocked", "failed"]},
+    "agent": {
+      "type": "object",
+      "required": ["provider", "model"],
+      "properties": {
+        "provider": {"type": "string", "minLength": 1},
+        "model": {"type": "string", "minLength": 1},
+        "version_or_interface": {"type": "string"}
+      }
+    },
+    "inputs": {"type": "array", "items": {"type": "string"}},
+    "prompt_files": {"type": "array", "items": {"type": "string"}},
+    "outputs": {"type": "array", "items": {"type": "string"}},
+    "files_modified": {"type": "array", "items": {"type": "string"}},
+    "tools": {"type": "array", "items": {"type": "string"}},
+    "verification": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "handoff": {"type": "string", "minLength": 1},
+    "claims_affected": {"type": "array", "items": {"type": "string"}},
+    "assumptions_affected": {"type": "array", "items": {"type": "string"}},
+    "experiments_affected": {"type": "array", "items": {"type": "string"}},
+    "external_sources": {"type": "array", "items": {"type": "string"}},
+    "output_commit": {"type": "string"}
+  }
+}

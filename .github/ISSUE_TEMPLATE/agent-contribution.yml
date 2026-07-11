@@ -1,0 +1,41 @@
+name: Agent contribution
+description: Track substantial AI-assisted work without requesting private reasoning.
+title: "[Agent]: "
+labels: ["ai-assisted", "status:needs-review"]
+body:
+  - type: input
+    id: provider
+    attributes: {label: Agent provider}
+    validations: {required: true}
+  - type: input
+    id: model
+    attributes: {label: Model or interface label, description: Enter unknown rather than guessing.}
+    validations: {required: true}
+  - type: input
+    id: operator
+    attributes: {label: Human operator, description: Enter unknown if not known.}
+    validations: {required: true}
+  - type: textarea
+    id: task
+    attributes: {label: Task and scope}
+    validations: {required: true}
+  - type: textarea
+    id: prompts
+    attributes: {label: Prompt availability and marked redactions, description: Do not provide private chain-of-thought or secrets.}
+    validations: {required: true}
+  - type: textarea
+    id: tools_files
+    attributes: {label: Tools used and files produced}
+    validations: {required: true}
+  - type: textarea
+    id: verification
+    attributes: {label: Verification performed}
+    validations: {required: true}
+  - type: textarea
+    id: limitations
+    attributes: {label: Limitations and unresolved questions}
+    validations: {required: true}
+  - type: input
+    id: run
+    attributes: {label: Agent-run record location}
+    validations: {required: true}
