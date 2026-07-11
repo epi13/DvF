@@ -4,6 +4,8 @@ A space to explore an assumption-indexed method for testing how far predetermine
 
 # Constraint Without Predetermination
 
+##
+
 ## An Operational Investigation of Determinism, Randomness, and Multiple Possible Outcomes
 
 ### Abstract
