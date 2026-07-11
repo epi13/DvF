@@ -3,7 +3,7 @@ timestamp_utc: "2026-07-11T23:49:28Z"
 human_operator: unknown
 issue_or_pull_request: unknown
 task: "Bootstrap DvF as a collaborative, reproducible, AI-assisted research project."
-status: complete
+status: partial
 agent:
   provider: OpenAI
   model: GPT-5
@@ -37,4 +37,5 @@ external_sources: []
 output_commit: 2f67fa1
 limitations:
   - "No physical experiments, literature review, external datasets, or scientific analyses were performed."
+  - "Publishing is pending because GitHub CLI is not installed and HTTPS push requested interactive credentials."
 handoff: handoff.md

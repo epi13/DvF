@@ -2,7 +2,7 @@
 
 ## Current state and changed files
 
-The bootstrap is complete on `codex/bootstrap-collaborative-research`. It preserves the prospectus and adds governance, research and experiment templates, schemas, validation code, tests, documentation, GitHub collaboration files, data/results policy, and provenance infrastructure.
+The repository bootstrap is implemented and committed locally on `codex/bootstrap-collaborative-research`. It preserves the prospectus and adds governance, research and experiment templates, schemas, validation code, tests, documentation, GitHub collaboration files, data/results policy, and provenance infrastructure. Publishing and draft PR creation remain pending because GitHub CLI is unavailable and the HTTPS remote requested interactive credentials.
 
 ## Assumptions relied on
 
@@ -10,7 +10,7 @@ The existing README is the authoritative prospectus, Apache-2.0 remains unchange
 
 ## Unresolved problems
 
-External repository settings, label creation, archival data storage, scientific record formalization, apparatus access, and source review require later human/domain decisions.
+Install and authenticate GitHub CLI, then push the branch and open the requested draft PR. External repository settings, label creation, archival data storage, scientific record formalization, apparatus access, and source review require later human/domain decisions.
 
 ## Recommended next actions and warnings
 

@@ -2,4 +2,4 @@ schema_version: 1
 runs:
   - run_id: bootstrap-codex-20260711
     path: 2026/07/bootstrap-codex-20260711
-    status: complete
+    status: partial

@@ -17,3 +17,4 @@
 
 - Initial `make all` runs exposed line formatting, missing typing marker/stubs, and MkDocs navigation warnings; each was corrected and the full suite rerun.
 - GitHub Actions execution and external repository settings cannot be verified locally.
+- Branch publication and draft PR creation are pending: `git push` requested interactive HTTPS credentials, and the required `gh` CLI is not installed.
