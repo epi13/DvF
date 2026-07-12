@@ -1,0 +1,37 @@
+name: Experiment proposal
+description: Propose a controlled, assumption-indexed experiment.
+title: "[Experiment]: "
+labels: ["area:experiment", "status:needs-triage"]
+body:
+  - type: textarea
+    id: target
+    attributes: {label: Target hypothesis and model class}
+    validations: {required: true}
+  - type: textarea
+    id: controls
+    attributes: {label: Controls and comparison conditions}
+    validations: {required: true}
+  - type: textarea
+    id: variables
+    attributes: {label: Independent and dependent variables}
+    validations: {required: true}
+  - type: textarea
+    id: confounders
+    attributes: {label: Confounders and leakage risks}
+    validations: {required: true}
+  - type: textarea
+    id: analysis
+    attributes: {label: Analysis plan and stopping rule}
+    validations: {required: true}
+  - type: textarea
+    id: requirements
+    attributes: {label: Required data, software, equipment, and expertise}
+    validations: {required: true}
+  - type: textarea
+    id: preregistration
+    attributes: {label: Preregistration plan}
+    validations: {required: true}
+  - type: textarea
+    id: safety
+    attributes: {label: Safety, ethics, privacy, and licensing concerns}
+    validations: {required: true}

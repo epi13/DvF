@@ -1,0 +1,23 @@
+run_id: ""
+timestamp_utc: ""
+human_operator: unknown
+issue_or_pull_request: unknown
+task: ""
+status: planned
+agent:
+  provider: unknown
+  model: unknown
+  version_or_interface: unknown
+inputs: []
+prompt_files: [prompt.md]
+outputs: []
+files_modified: []
+tools: []
+verification: ["not yet run"]
+claims_affected: []
+assumptions_affected: []
+experiments_affected: []
+external_sources: []
+output_commit: unknown
+limitations: []
+handoff: handoff.md

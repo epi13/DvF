@@ -1,0 +1,31 @@
+name: Claim or hypothesis
+description: Add, refine, or challenge an assumption-indexed statement.
+title: "[Claim/Hypothesis]: "
+labels: ["status:needs-evidence"]
+body:
+  - type: textarea
+    id: claim
+    attributes: {label: Exact claim or hypothesis, description: State one scoped proposition.}
+    validations: {required: true}
+  - type: dropdown
+    id: classification
+    attributes:
+      label: Epistemic classification
+      options: [Definition, Mathematical consequence, Empirical observation, Established experimental result, Model-dependent conclusion, Interpretive inference, Working hypothesis, Speculation, Open question]
+    validations: {required: true}
+  - type: textarea
+    id: assumptions
+    attributes: {label: Assumptions}
+    validations: {required: true}
+  - type: textarea
+    id: predicted
+    attributes: {label: Predicted or supporting evidence}
+    validations: {required: true}
+  - type: textarea
+    id: contradictory
+    attributes: {label: Contradictory evidence and alternatives}
+    validations: {required: true}
+  - type: textarea
+    id: falsification
+    attributes: {label: Falsification or revision conditions}
+    validations: {required: true}

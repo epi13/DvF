@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the repository release used; citation metadata is provisional until an archival release exists."
+title: "DvF: Determinism versus constrained openness"
+type: software
+authors:
+  - name: "DvF contributors"
+repository-code: "https://github.com/epi13/DvF"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-07-11

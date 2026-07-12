@@ -1,0 +1,37 @@
+site_name: DvF Research
+site_description: Assumption-indexed research on determinism and constrained openness
+repo_url: https://github.com/epi13/DvF
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
+  - Project charter: project-charter.md
+  - Terminology: terminology.md
+  - Methodology:
+      - Constraint-first method: methodology/constraint-first-method.md
+      - Assumption indexing: methodology/assumption-indexing.md
+      - Falsifiability: methodology/falsifiability.md
+      - Epistemic classification: methodology/epistemic-classification.md
+      - Reproducibility: methodology/reproducibility.md
+  - Research workflow: collaboration/workflow.md
+  - Experiments:
+      - Overview: experiments/overview.md
+      - Preregistration: experiments/preregistration.md
+      - Data management: experiments/data-management.md
+      - Safety and ethics: experiments/safety-and-ethics.md
+  - Agents:
+      - Interaction: agents/interaction-protocol.md
+      - Provenance: agents/provenance-standard.md
+      - Handoff: agents/handoff-protocol.md
+      - Evaluation: agents/evaluation-rubric.md
+      - Privacy: agents/privacy-and-reasoning.md
+  - Collaboration:
+      - Labels: collaboration/labels.md
+      - Review guide: collaboration/review-guide.md
+      - Disagreement: collaboration/conflict-and-disagreement.md
+  - Contributing: contributing.md
+  - Governance: governance.md
+  - Decision records:
+      - Index: decisions/README.md
+      - ADR-0001: decisions/ADR-0001-repository-architecture.md
+strict: true

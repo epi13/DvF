@@ -1,0 +1,41 @@
+run_id: bootstrap-codex-20260711
+timestamp_utc: "2026-07-11T23:49:28Z"
+human_operator: unknown
+issue_or_pull_request: unknown
+task: "Bootstrap DvF as a collaborative, reproducible, AI-assisted research project."
+status: partial
+agent:
+  provider: OpenAI
+  model: GPT-5
+  version_or_interface: Codex
+inputs:
+  - README.md at commit 0b50437
+  - user-provided bootstrap task
+prompt_files: [prompt.md]
+outputs:
+  - collaborative repository scaffold
+files_created:
+  - AGENTS.md and root collaboration policy
+  - docs, research records, experiment designs, and manuscript scaffold
+  - Python validator, schemas, tests, and automation
+  - data, results, prompts, and agent-run infrastructure
+files_modified:
+  - README.md
+  - manuscript/prospectus.md
+  - repository infrastructure listed in the bootstrap task
+tools:
+  - Codex filesystem and shell tools
+verification:
+  - "make all: Ruff, mypy, 10 pytest tests, strict repository validation, and strict MkDocs build passed."
+  - "pre-commit hooks passed after bootstrap formatting checks; hooks are rerun against tracked files before push."
+  - "Original README and manuscript/prospectus.md compared byte-for-byte with no differences."
+claims_affected: []
+assumptions_affected: []
+experiments_affected:
+  - "Conceptual documentation for arms A through E; no run records created."
+external_sources: []
+output_commit: 2f67fa1
+limitations:
+  - "No physical experiments, literature review, external datasets, or scientific analyses were performed."
+  - "Publishing is pending because GitHub CLI is not installed and HTTPS push requested interactive credentials."
+handoff: handoff.md

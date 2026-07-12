@@ -1,0 +1,17 @@
+name: Documentation
+description: Correct or improve documentation without changing research conclusions silently.
+title: "[Docs]: "
+labels: ["area:documentation", "status:needs-triage"]
+body:
+  - type: textarea
+    id: location
+    attributes: {label: Location and problem}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: Proposed correction or improvement}
+    validations: {required: true}
+  - type: textarea
+    id: basis
+    attributes: {label: Evidence or authoritative basis, description: Required for substantive corrections; state not applicable for formatting only.}
+    validations: {required: true}

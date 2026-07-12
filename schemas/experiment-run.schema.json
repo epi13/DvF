@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/epi13/DvF/schemas/experiment-run.schema.json",
+  "title": "DvF experiment run",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["experiment_id", "run_id", "run_type", "hypothesis_ids", "assumption_ids", "preregistration_commit", "timestamp_utc", "operator", "apparatus_or_simulator", "software_version", "configuration_file", "random_seeds", "input_data", "output_data", "checksums", "exclusion_criteria", "deviations_from_protocol", "analysis_status", "result_status", "limitations", "provenance"],
+  "properties": {
+    "experiment_id": {"type": "string", "minLength": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "run_type": {"enum": ["simulated", "physical", "imported", "synthetic", "demonstration-only"]},
+    "hypothesis_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "assumption_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "preregistration_commit": {"type": "string"},
+    "timestamp_utc": {"type": "string", "format": "date-time"},
+    "operator": {"type": "string"},
+    "apparatus_or_simulator": {"type": "string"},
+    "software_version": {"type": "string"},
+    "configuration_file": {"type": "string"},
+    "random_seeds": {"type": "array", "items": {"type": ["integer", "string"]}},
+    "input_data": {"type": "array", "items": {"type": "string"}},
+    "output_data": {"type": "array", "items": {"type": "string"}},
+    "checksums": {"type": "object", "additionalProperties": {"type": "string"}},
+    "exclusion_criteria": {"type": "array", "items": {"type": "string"}},
+    "deviations_from_protocol": {"type": "array", "items": {"type": "string"}},
+    "analysis_status": {"enum": ["not-started", "exploratory", "confirmatory", "complete"]},
+    "result_status": {"enum": ["not-assessed", "null", "negative", "positive", "inconclusive"]},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "provenance": {"type": "string", "minLength": 1}
+  }
+}
