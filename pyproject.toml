@@ -14,7 +14,7 @@ dependencies = ["PyYAML>=6.0,<7", "jsonschema>=4.23,<5"]
 [project.optional-dependencies]
 dev = [
   "mkdocs>=1.6,<2",
-  "mypy>=1.11,<2",
+  "mypy>=1.11,<3",
   "pre-commit>=3.8,<5",
   "pytest>=8.3,<9",
   "ruff>=0.6,<1",
